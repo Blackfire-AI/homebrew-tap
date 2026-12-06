@@ -5,25 +5,25 @@ class Brigada < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.7.0/brigada-darwin-arm64.tar.gz"
-      sha256 "6dd2feb16ae6d58369ce01a97755abaee6153fa3330baeef20918fb7b61184de"
+      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.8.0/brigada-darwin-arm64.tar.gz"
+      sha256 "3eaae48b10d08506f5db78a74b6b5f1143a0454c0f4511e6433a31bef440e0ec"
     end
 
     on_intel do
-      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.7.0/brigada-darwin-amd64.tar.gz"
-      sha256 "43cf4bcf04a865b4c69a6e202a31c6925edf66b4c7e2a741d74b92da14982fba"
+      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.8.0/brigada-darwin-amd64.tar.gz"
+      sha256 "538b6c8e0315a6c4c38cc7fb9950fd9af2a0cdc2d52d063d1d25663a1052862b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.7.0/brigada-linux-arm64.tar.gz"
-      sha256 "17c1fc2cf3c4cfc185e9a5a4c29a4a79a29531cba1476cb6f2e62a7ea75e1398"
+      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.8.0/brigada-linux-arm64.tar.gz"
+      sha256 "2267198c7e85fb21a09a683f1ce004b97a43d0505fdc910ea4924a0edcc67031"
     end
 
     on_intel do
-      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.7.0/brigada-linux-amd64.tar.gz"
-      sha256 "bba87082cd6fb18c2e0fcf36d481758f2026f45d8b9ffac32d2bb7568b7810e3"
+      url "https://github.com/Blackfire-AI/brigada/releases/download/v1.8.0/brigada-linux-amd64.tar.gz"
+      sha256 "27b536cf449af107cad4817b91ed25873e1ba97a54ec8217831bfd8cd8df0f19"
     end
   end
 
